@@ -20,9 +20,9 @@
         }
     ],
     "require": {
-        "illuminate/http": "^9.35|^10.5|^11.0",
-        "illuminate/support": "^9.35|^10.5|^11.0",
-        "rennokki/laravel-sns-events": "dev-l11-compatibility"
+        "illuminate/http": "^9.35|^10.5|^11.0|^11.0|^12.0",
+        "illuminate/support": "^9.35|^10.5|^11.0|^12.0",
+        "rennokki/laravel-sns-events": "dev-l11compatibility"
     },
     "autoload": {
         "psr-4": {
