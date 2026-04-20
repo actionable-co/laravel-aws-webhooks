@@ -20,9 +20,9 @@
         }
     ],
     "require": {
-        "illuminate/http": "^9.35|^10.5|^11.0|^11.0|^12.0",
-        "illuminate/support": "^9.35|^10.5|^11.0|^12.0",
-        "rennokki/laravel-sns-events": "dev-l11compatibility"
+        "illuminate/http": "^9.35|^10.5|^11.0|^11.0|^12.0|^13.0",
+        "illuminate/support": "^9.35|^10.5|^11.0|^12.0|^13.0",
+        "rennokki/laravel-sns-events": "dev-laravel13"
     },
     "autoload": {
         "psr-4": {
@@ -45,7 +45,7 @@
     "repositories": [
         {
             "type": "vcs",
-            "url": "https://github.com/laravel-shift/laravel-sns-events.git"
+            "url": "https://github.com/actionable-co/laravel-sns-events.git"
         }
     ],
     "config": {
